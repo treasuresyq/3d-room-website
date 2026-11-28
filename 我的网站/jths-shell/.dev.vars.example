@@ -1,0 +1,6 @@
+DEEPSEEK_API_KEY=sk-your-key-here
+LLM_MODEL=deepseek-chat
+OWNER_NAME=TreasuresYQ
+OWNER_EMAIL=2539490080@qq.com
+# LLM_BASE_URL=https://api.deepseek.com
+# ALLOWED_ORIGINS=https://example.com

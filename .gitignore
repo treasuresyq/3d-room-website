@@ -1,4 +1,7 @@
-我的网站/
+我的网站/*
+!我的网站/jths-shell/
+!我的网站/jths-shell/**
+.dev.vars
 .netlify/
 .vercel/
 __pycache__/
