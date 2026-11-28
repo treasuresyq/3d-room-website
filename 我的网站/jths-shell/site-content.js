@@ -923,7 +923,7 @@ const CONTENT = {
       ]
     }
   },
-  chat: { endpoint: "" },
+  chat: { endpoint: "/api/chat" },
   contact: {
     greeting: "你好！\n无论是 AI 产品的探讨、合作机会，\n还是前沿信息都可聊聊，都欢迎写信给我。"
   }
