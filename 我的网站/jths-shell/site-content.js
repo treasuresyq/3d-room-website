@@ -193,7 +193,7 @@ const CONTENT = {
         type: "金融投研",
         desc: "一个本地优先的 AI 投资研究工作台。把自选行情、财务、新闻、研究报告和投资逻辑放在同一处，用 Agent 串起「发现问题 → 收集依据 → 形成报告 → 保存判断 → 重新复核」的研究链路。",
         statusText: "已上线，可以进行演示",
-        url: "https://folio.helson.top",
+        url: "https://folio.treasuresyq.top/",
         bg: "#D6F04F",
         fg: "#1C2342"
       },
