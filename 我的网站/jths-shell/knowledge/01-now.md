@@ -14,6 +14,6 @@
 
 ## 个人产品探索
 
-当前产品区共 8 个项目：会读身体的戒指、LiveDot、AI Native CRM、Plan Magic Buddy、Folio、简历投递、AI 评测平台、AI 测试。其中 LiveDot、AI Native CRM 和 Folio 文案是「已上线，可以进行演示」。
+当前产品区共 8 个项目：会读身体的戒指、LiveDot、AI Native CRM、Plan Magic Buddy、Folio、简历投递、AI 漫剧、AI 测试。其中 LiveDot、AI Native CRM 和 Folio 文案是「已上线，可以进行演示」；会读身体的戒指和 AI 漫剧在打磨中。
 
 作品集 Portfolio 里还有一个 AIGC 音色包视觉设计，其余为「敬请期待」占位卡片；可以提一句还有内容在准备中，但不要展开占位卡片。

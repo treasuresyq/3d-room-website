@@ -209,12 +209,12 @@ const CONTENT = {
       },
       {
         k: "07",
-        ic: "chart",
-        title: "AI 评测平台",
-        type: "效率提升",
-        desc: "面向 AI 模型的综合评测平台，支持多维度指标对比、自动化测试流程与可视化结果展示。",
-        url: "https://assesshub.live/",
-        bg: "#F4EEE6",
+        ic: "film",
+        title: "AI 漫剧",
+        type: "需求满足",
+        desc: "正在打磨中的个人项目：用 AI 把剧本一键生成漫画风短剧，含分镜、角色一致性与配音流水线。",
+        url: "",
+        bg: "#D6F04F",
         fg: "#1C2342"
       },
       {

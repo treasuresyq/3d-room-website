@@ -6,11 +6,11 @@
 
 ## 你在做什么？
 
-现在主线是做一枚会读懂身体的智能戒指。它读取心率、HRV、体温与皮电反应，把信息交给 App 里的个人 Agent 判断，帮用户理解自己的身体节奏。产品区还有 LiveDot、AI Native CRM、Plan Magic Buddy、Folio、简历投递、AI 评测平台和 AI 测试。
+现在主线是做一枚会读懂身体的智能戒指。它读取心率、HRV、体温与皮电反应，把信息交给 App 里的个人 Agent 判断，帮用户理解自己的身体节奏。产品区还有 LiveDot、AI Native CRM、Plan Magic Buddy、Folio、简历投递、AI 漫剧和 AI 测试。
 
 ## 你的作品有哪些？
 
-当前产品区有 8 个项目：会读身体的戒指、LiveDot、AI Native CRM、Plan Magic Buddy、Folio、简历投递、AI 评测平台、AI 测试。LiveDot、AI Native CRM 和 Folio 是可以演示的在线项目；会读身体的戒指还在打磨中。
+当前产品区有 8 个项目：会读身体的戒指、LiveDot、AI Native CRM、Plan Magic Buddy、Folio、简历投递、AI 漫剧、AI 测试。LiveDot、AI Native CRM 和 Folio 是可以演示的在线项目；会读身体的戒指和 AI 漫剧还在打磨中。
 
 ## 你的经历有哪些？
 
